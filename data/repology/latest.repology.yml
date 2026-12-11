@@ -17,42 +17,6 @@
   origversion: null
   status: newest
   summary: Sexy ANSI fonts for the console
-- repo: fedora_39
-  subrepo: updates
-  srcname: rust-cfonts
-  binnames:
-    - cfonts
-    - rust-cfonts-devel
-    - rust-cfonts+default-devel
-    - rust-cfonts-debuginfo
-    - rust-cfonts-debugsource
-  visiblename: rust-cfonts
-  version: 1.2.0
-  origversion: 1.2.0-1.fc39
-  status: outdated
-  summary: Sexy ANSI fonts for the console
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: rust-cfonts
-  binnames:
-    - cfonts
-    - rust-cfonts-devel
-    - rust-cfonts+default-devel
-    - rust-cfonts-debuginfo
-    - rust-cfonts-debugsource
-  visiblename: rust-cfonts
-  version: 1.1.2
-  origversion: 1.1.2-1.fc39
-  status: legacy
-  summary: Sexy ANSI fonts for the console
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: rust-cfonts
@@ -90,24 +54,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: rust-cfonts
-  binnames:
-    - cfonts
-    - rust-cfonts-devel
-    - rust-cfonts+default-devel
-    - rust-cfonts-debuginfo
-    - rust-cfonts-debugsource
-  visiblename: rust-cfonts
-  version: 1.2.0
-  origversion: 1.2.0-2.fc41
-  status: legacy
-  summary: Sexy ANSI fonts for the console
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: rust-cfonts
   binnames:
@@ -120,6 +66,24 @@
   version: 1.3.0
   origversion: 1.3.0-1.fc41
   status: newest
+  summary: Sexy ANSI fonts for the console
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: rust-cfonts
+  binnames:
+    - cfonts
+    - rust-cfonts-devel
+    - rust-cfonts+default-devel
+    - rust-cfonts-debuginfo
+    - rust-cfonts-debugsource
+  visiblename: rust-cfonts
+  version: 1.2.0
+  origversion: 1.2.0-2.fc41
+  status: legacy
   summary: Sexy ANSI fonts for the console
   licenses:
     - GPL-3.0-or-later
@@ -324,6 +288,17 @@
   licenses:
     - GPL-3.0-or-later
 - repo: nix_stable_26_05
+  srcname: cfonts
+  visiblename: cfonts
+  version: 1.3.0
+  origversion: null
+  status: newest
+  summary: Silly little command line tool for sexy ANSI fonts in the console
+  maintainers:
+    - jakob.leifhelm@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_11
   srcname: cfonts
   visiblename: cfonts
   version: 1.3.0
